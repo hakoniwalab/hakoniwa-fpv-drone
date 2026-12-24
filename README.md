@@ -86,7 +86,7 @@ py -3.12 tools\foundation.py toolchain --recipe-id fpv-drone-design-angle-flight
 py -3.12 tools\recipe.py configure --recipe ..\hakoniwa-fpv-drone\recipes\business-pack\fpv-drone-design-angle-flight.yaml
 ```
 
-最初の`doctor`は、Foundationがまだないので`MISSING`になります。これは正常です。`configure`は、不足している兄弟リポジトリ（`hakoniwa-core-pro`、`hakoniwa-pdu-python`、`hakoniwa-pdu-endpoint`、`hakoniwa-pdu-bridge-core`、`hakoniwa-drone-core` v4.1.1、`hakoniwa-threejs-drone`）をcloneし、Foundation（`work/foundation/install`）をビルドし、Recipeが宣言するPython依存（`pygame`、`PyYAML`、`trimesh`）をFoundation Pythonへ入れます。初回は10分以上かかります。完了すると、`(hako)`シェルの`python`はFoundation Pythonを指すので、以降は`python`で実行します。`configure`が最後に`Foundation: SATISFIED`で終わっていることを確認してください。終わっていないうちは、`python`はシステムのPythonのままで、手順5の`fpv.py`が`Foundation Python not found`で止まります。
+最初の`doctor`は、Foundationがまだないので`MISSING`になります。これは正常です。`configure`は、不足している兄弟リポジトリ（`hakoniwa-core-pro`、`hakoniwa-pdu-python`、`hakoniwa-pdu-endpoint`、`hakoniwa-pdu-bridge-core`、`hakoniwa-drone-core` v4.1.1、`hakoniwa-threejs-drone`）をcloneし、Foundation（`work/foundation/install`）をビルドし、Recipeが宣言するPython依存（`pygame-ce`、`PyYAML`、`trimesh`）をFoundation Pythonへ入れます。初回は10分以上かかります。完了すると、`(hako)`シェルの`python`はFoundation Pythonを指すので、以降は`python`で実行します。`configure`が最後に`Foundation: SATISFIED`で終わっていることを確認してください。終わっていないうちは、`python`はシステムのPythonのままで、手順5の`fpv.py`が`Foundation Python not found`で止まります。
 
 drone-coreのリリースバイナリとMuJoCoは、cloneしただけでは入っていません。次の手順4で用意します。
 
