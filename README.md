@@ -36,6 +36,8 @@ Catalog属性を追加してもRecipeの参照形式を壊さず、実行backend
 
 前提：Python 3.12（Homebrew版は不可）、Xcode Command Line Tools、`brew install glfw`、PS5コントローラをBluetoothまたはUSBで接続済み。Business Pack側の前提は[Getting Started](https://github.com/hakoniwalab/hakoniwa-business-pack/blob/main/docs/getting-started-ja.md)を参照してください。飛行まで検証済みなのはmacOS（Apple Silicon）です。
 
+> Windows用のバイナリの提供は終了しました。Drone Coreの`win.zip`を使うため、以下のWindows（PowerShell）の手順は現在使えません。
+
 Windows 11（x64）では、PowerShellで実行し、`python3.12`を`py -3.12`に読み替えます。コマンドが異なる箇所には、Windows（PowerShell）用のブロックを別に示します。PowerShellでは、行の継続に`\`ではなく`` ` ``（バッククォート）を使います。Windowsでは、事前にVisual Studio 2022（C++デスクトップ開発）と、自分でcloneしたvcpkgへBoostとGLFWを入れておきます（Business Pack Getting Startedの4.2）。
 
 ```powershell
@@ -216,6 +218,8 @@ python ..\hakoniwa-fpv-drone\tools\fpv.py open-viewer --output ..\hakoniwa-fpv-d
 - **Three.jsビューアに機体の状態が出ない**：左上の**connect**を押したか確認してください。`start`が`port 28765 ... is in use`で止まる場合は、表示されたプロセスを止めるか、`configure`で別のポートを指定してから、もう一度`start`してください。
 
 ## Windows配布用ZIP（一般ユーザー向け、Master3X）
+
+> Windows用のバイナリの提供は終了しました。ZIPの配布は行っておらず、Drone Coreの`win.zip`も公開を終了したため、以下の手順は現在使えません。
 
 Quick Startで構築し、Windowsで動作を確認したWorkspaceを、Python・Git・ビルド環境なしで動くZIPにまとめます。利用者は、ZIPを展開して`start-fpv-drone.bat`を実行するだけです。PS5コントローラで操縦し、Three.jsのビューアで見ます。利用者向けの手順は[Windowsアプリ 利用ガイド](docs/windows-portable-app.md)を参照してください。
 
