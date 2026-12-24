@@ -207,8 +207,8 @@ runtime_dependencies:
     interpreter: work/foundation/install/python
     requirements: recipes/requirements/fpv-drone-design-angle-flight.txt
     packages:
-      - name: pygame
-        version: 2.6.1
+      - name: pygame-ce
+        version: 2.5.8
         purpose: Read PS5 DualSense controller events in the Drone Core rc-custom.py client.
       - name: PyYAML
         version: 6.0.3
