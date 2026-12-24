@@ -1,5 +1,7 @@
 # Hakoniwa FPV Drone（Master3X）Windowsアプリ 利用ガイド
 
+> **このアプリの配布は終了しました。** Windows用のバイナリは提供していません。以下は公開当時の説明です。
+
 Master3Xの機体を、PS5コントローラ（DualSense）で操縦し、ブラウザのThree.jsビューアで見るWindows向けアプリです。ZIPを展開して`start-fpv-drone.bat`を実行するだけで動きます。Python・Git・WSL・Docker・C++ビルド環境のインストールは不要です。
 
 アプリの作り方（開発者向け）は、READMEの[Windows配布用ZIP](../README.md#windows配布用zip一般ユーザー向けmaster3x)を参照してください。
